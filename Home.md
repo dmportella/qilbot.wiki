@@ -1,5 +1,9 @@
 Welcome to the qilbot wiki!
 
+##Current release 
+
+[![Github Release](https://img.shields.io/github/release/dmportella/qilbot.svg)](https://github.com/dmportella/qilbot/releases)
+
 ## Tasks
 
 Below is a list of the top items I need to get on with.
