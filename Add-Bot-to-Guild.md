@@ -1,1 +1,15 @@
-* TODO: https://discordapp.com/oauth2/authorize?client_id=appid&scope=bot&permissions=0
+## Adding bot to a server
+
+1. Get your `ApplicationID` that you created on the previous page [Create Bot](https://github.com/dmportella/qilbot/wiki/Discord-Bot-Creation)
+2. Replace the APPID from the link below.
+   * https://discordapp.com/oauth2/authorize?scope=bot&permissions=0&client_id=APPID
+   * The link above gives the bot the lowest level of permissions. Currently `Qilbot` doesn't require higher levels this however may change in the future.
+3. Visiting this URL you will see the page below. 
+   * Select which server you want your bot be and press authorise.
+   * All done
+
+
+![Adding Bot](http://i.imgur.com/z5K2JU7.png)
+
+
+
