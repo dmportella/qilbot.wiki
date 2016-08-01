@@ -12,6 +12,7 @@
 ![Step One](http://i.imgur.com/O216xc5.png)
 
 1. This is your application `ID` you will need this for later.
+   * Application Id is used to add your bot to a discord server. see [Add bot to guild](https://github.com/dmportella/qilbot/wiki/Add-Bot-to-Guild)
 2. This is the secret for you application *dont share this with anyone*.
 3. Click `Create a Bot user`
    * An dialog will open asking if you are really sure you want todo this just say yes.
