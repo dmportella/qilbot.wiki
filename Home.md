@@ -7,5 +7,5 @@ Welcome to the qilbot wiki!
 
 ***
 
-* [Create Bot](https://github.com/dmportella/qilbot/wiki/Discord-Bot-Creation)
-* [Add Bot to Server](https://github.com/dmportella/qilbot/wiki/Add-Bot-to-Guild)
+* [Create the Bot](https://github.com/dmportella/qilbot/wiki/Discord-Bot-Creation)
+* [Add the Bot to Server](https://github.com/dmportella/qilbot/wiki/Add-Bot-to-Guild)
